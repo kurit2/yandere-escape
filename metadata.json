@@ -1,0 +1,6 @@
+{
+  "name": "ヤンデレの刃物回避ゲーム",
+  "description": "ヤンデレの女の子「愛華」から投げられる刃物をコントロールしながら避けるゲーム。彼女の好感度を会話を通して100まで上げるとクリアとなります。10秒ごとに危険な会話イベントが発生！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
